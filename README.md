@@ -1,4 +1,4 @@
-# AltShift Kanban Board
+# Alt Life Labs Kanban Board
 
 A Docker-ready Kanban board built with React, Express, and file-based persistence. It is designed to be easy to demo in an interview, validate quickly, and tweak live if needed.
 
